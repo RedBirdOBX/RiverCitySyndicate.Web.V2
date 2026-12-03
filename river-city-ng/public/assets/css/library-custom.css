@@ -576,14 +576,14 @@ h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
 ====================================== */
 
 section {
-    padding: 120px 0;
+    padding: 90px 0;
     overflow: hidden;
     background: #fff;
     position: relative;
 }
 
     section.md {
-        padding: 90px 0;
+        padding: 65px 0;
     }
 
 .big-input, .big-textarea, .big-select select {
@@ -16744,11 +16744,11 @@ section {
 @media (max-width: 1199px) {
 
     section {
-        padding: 90px 0;
+        padding: 67.5px 0;
     }
 
         section.md {
-            padding: 70px 0;
+            padding: 52.5px 0;
         }
 
     .md-height-auto {
@@ -16856,11 +16856,11 @@ section {
 
     /* custom */
     section {
-        padding: 70px 0;
+        padding: 52.5px 0;
     }
 
         section.md {
-            padding: 50px 0;
+            padding: 37.5px 0;
         }
 
     /* verticle align */
