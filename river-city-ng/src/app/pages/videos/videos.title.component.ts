@@ -10,5 +10,5 @@ import { RouterLink } from "@angular/router";
 
 export class VideosTitleComponent
 {
-    bannerImage = '/assets/imgs/page-titles/videos.jpg';
+    bannerImage = '/assets/imgs/page-titles/videos-2.jpg';
 }
